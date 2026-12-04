@@ -90,7 +90,7 @@ export default function Content() {
           imagenUrl="Schneider.jpg"
           titulo="KaiserCalc"
           descripcion="Calculadora de estadistiscas y sinergias de jugadores de CTDT. Utilizada por la comunidad latina del juego movil."
-          pageUrl="https://kaiser-calc-js-git-develop-lautyjaime09-gmailcoms-projects.vercel.app/"
+          pageUrl="https://kaiser-calc-js.vercel.app/"
           codeUrl="https://github.com/Lauty1550/KaiserCalc"
           skills={["PythonIcon", "ReactIcon", "CssIcon"]}
         />
